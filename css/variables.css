@@ -1,0 +1,9 @@
+/* Paleta da Dra. Milene: azul-marinho da marca e rosé do consultório */
+:root {
+  --brand: #2c3e63; --brand-strong: #233250; --brand-deep: #1a263d; --gold: #f3dcd8; --accent: #b9636a; --wine: #111a2b; --wine-deep: #0b111d;
+  --bg-1: #fafafb; --bg-2: #f2f3f6; --bg-3: #e3e6ec; --bg-4: #233250; --bg-5: #1e2b45; --bg-6: #1a263d; --bg-7: #121b2d;
+  --text: #1d2130; --text-muted: #4e5364; --text-on-dark: #fbf8f6; --text-on-dark-muted: #e0e3ea; --line: #e5e7ed;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
